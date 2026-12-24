@@ -5,4 +5,4 @@
 :HL["/nayha-site/_next/static/media/f595011b4d8c1509-s.p.0xw0t0hr1xcps.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"room","t":"d","k":"zuta-levana","s":["styles"]},"h":131136,"c":"$Q2"}]]
-0:{"b":"5PwifF1F7n4lGd2ZpUhnE","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"YxT-yae4cORffPLyfzLfZ","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

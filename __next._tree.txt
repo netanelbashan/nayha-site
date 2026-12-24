@@ -4,4 +4,4 @@
 :HL["/nayha-site/_next/static/media/e4d921c772ffb111-s.p.2d4hsko6owe5u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/nayha-site/_next/static/media/f595011b4d8c1509-s.p.0xw0t0hr1xcps.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"5PwifF1F7n4lGd2ZpUhnE","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"YxT-yae4cORffPLyfzLfZ","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

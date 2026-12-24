@@ -1,4 +1,4 @@
 :HL["/nayha-site/_next/static/chunks/0nao6-z-to380.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"5PwifF1F7n4lGd2ZpUhnE","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"YxT-yae4cORffPLyfzLfZ","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

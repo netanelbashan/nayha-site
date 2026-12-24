@@ -1,18 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
 <loc>https://netanelbashan.github.io/nayha-site</loc>
+<xhtml:link rel="alternate" hreflang="he" href="https://netanelbashan.github.io/nayha-site" />
+<xhtml:link rel="alternate" hreflang="en" href="https://netanelbashan.github.io/nayha-site/en" />
+</url>
+<url>
+<loc>https://netanelbashan.github.io/nayha-site/en</loc>
+<xhtml:link rel="alternate" hreflang="he" href="https://netanelbashan.github.io/nayha-site" />
+<xhtml:link rel="alternate" hreflang="en" href="https://netanelbashan.github.io/nayha-site/en" />
 </url>
 <url>
 <loc>https://netanelbashan.github.io/nayha-site/mul-hermon</loc>
+<xhtml:link rel="alternate" hreflang="he" href="https://netanelbashan.github.io/nayha-site/mul-hermon" />
+<xhtml:link rel="alternate" hreflang="en" href="https://netanelbashan.github.io/nayha-site/en/mul-hermon" />
+</url>
+<url>
+<loc>https://netanelbashan.github.io/nayha-site/en/mul-hermon</loc>
+<xhtml:link rel="alternate" hreflang="he" href="https://netanelbashan.github.io/nayha-site/mul-hermon" />
+<xhtml:link rel="alternate" hreflang="en" href="https://netanelbashan.github.io/nayha-site/en/mul-hermon" />
 </url>
 <url>
 <loc>https://netanelbashan.github.io/nayha-site/teshuri</loc>
+<xhtml:link rel="alternate" hreflang="he" href="https://netanelbashan.github.io/nayha-site/teshuri" />
+<xhtml:link rel="alternate" hreflang="en" href="https://netanelbashan.github.io/nayha-site/en/teshuri" />
+</url>
+<url>
+<loc>https://netanelbashan.github.io/nayha-site/en/teshuri</loc>
+<xhtml:link rel="alternate" hreflang="he" href="https://netanelbashan.github.io/nayha-site/teshuri" />
+<xhtml:link rel="alternate" hreflang="en" href="https://netanelbashan.github.io/nayha-site/en/teshuri" />
 </url>
 <url>
 <loc>https://netanelbashan.github.io/nayha-site/zuta-levana</loc>
+<xhtml:link rel="alternate" hreflang="he" href="https://netanelbashan.github.io/nayha-site/zuta-levana" />
+<xhtml:link rel="alternate" hreflang="en" href="https://netanelbashan.github.io/nayha-site/en/zuta-levana" />
+</url>
+<url>
+<loc>https://netanelbashan.github.io/nayha-site/en/zuta-levana</loc>
+<xhtml:link rel="alternate" hreflang="he" href="https://netanelbashan.github.io/nayha-site/zuta-levana" />
+<xhtml:link rel="alternate" hreflang="en" href="https://netanelbashan.github.io/nayha-site/en/zuta-levana" />
 </url>
 <url>
 <loc>https://netanelbashan.github.io/nayha-site/ginat-egoz</loc>
+<xhtml:link rel="alternate" hreflang="he" href="https://netanelbashan.github.io/nayha-site/ginat-egoz" />
+<xhtml:link rel="alternate" hreflang="en" href="https://netanelbashan.github.io/nayha-site/en/ginat-egoz" />
+</url>
+<url>
+<loc>https://netanelbashan.github.io/nayha-site/en/ginat-egoz</loc>
+<xhtml:link rel="alternate" hreflang="he" href="https://netanelbashan.github.io/nayha-site/ginat-egoz" />
+<xhtml:link rel="alternate" hreflang="en" href="https://netanelbashan.github.io/nayha-site/en/ginat-egoz" />
 </url>
 </urlset>

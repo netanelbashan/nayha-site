@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002F[room]","\u002Fen\u002F[room]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

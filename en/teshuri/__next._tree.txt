@@ -1,5 +1,5 @@
 :HL["/nayha-site/_next/static/chunks/12626hjaiv64f.css","style"]
-:HL["/nayha-site/_next/static/chunks/0bwh73ppqoz59.css","style"]
+:HL["/nayha-site/_next/static/chunks/35_qjuyh86jup.css","style"]
 :HL["/nayha-site/_next/static/media/114fc06d512fadc4-s.p.0ez4v79bivx4c.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/nayha-site/_next/static/media/af20f594d26ec4fd-s.p.06674-1f_j6ex.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/nayha-site/_next/static/media/e4d921c772ffb111-s.p.2d4hsko6owe5u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -8,4 +8,4 @@
 3:[["children",{"s":{"n":"room","t":"d","k":"teshuri","s":[]},"h":131136,"c":"$Q4"}]]
 2:[["children",{"s":"en","h":262192,"c":"$Q3"}]]
 1:[["children",{"s":"(en)","h":262256,"c":"$Q2"}]]
-0:{"b":"MLAQdqG_bGB9vP9z2oOXo","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"dHnhLXjwyLMSgjzI-8B6M","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

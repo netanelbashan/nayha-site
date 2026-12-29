@@ -14,6 +14,7 @@ jobs:
       - name: Open the fonts
         env: { FONT_KEY: "${{ secrets.FONT_KEY }}" }
         run: |
+          mkdir -p _next/static/media # git keeps no empty folders
           for f in locked/*.enc; do
             openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -pass env:FONT_KEY -in "$f" -out "_next/static/media/$(basename "$f" .enc)"
           done

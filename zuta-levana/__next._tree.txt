@@ -1,10 +1,9 @@
-:HL["/nayha-site/_next/static/chunks/12626hjaiv64f.css","style"]
-:HL["/nayha-site/_next/static/chunks/35_qjuyh86jup.css","style"]
-:HL["/nayha-site/_next/static/media/114fc06d512fadc4-s.p.0ez4v79bivx4c.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/nayha-site/_next/static/media/af20f594d26ec4fd-s.p.06674-1f_j6ex.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/nayha-site/_next/static/media/e4d921c772ffb111-s.p.2d4hsko6owe5u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/nayha-site/_next/static/media/f595011b4d8c1509-s.p.0xw0t0hr1xcps.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/nayha-site/_next/static/chunks/23svzo0ejeh34.css","style"]
+:HL["/nayha-site/_next/static/chunks/02oh-gcc-k3fy.css","style"]
+:HL["/nayha-site/_next/static/media/Leon_Bold-s.p.1z002jlig0ao3.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/nayha-site/_next/static/media/Leon_Regular-s.p.2htcgto9t1i6t.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/nayha-site/_next/static/media/Leon_Thin-s.p.26cy-_4g--4oa.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"room","t":"d","k":"zuta-levana","s":["en","styles"]},"h":131136,"c":"$Q3"}]]
 1:[["children",{"s":"(he)","h":262192,"c":"$Q2"}]]
-0:{"b":"dHnhLXjwyLMSgjzI-8B6M","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"8IzaGluZI-TKp8Us7EMBL","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

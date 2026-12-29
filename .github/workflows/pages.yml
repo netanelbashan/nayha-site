@@ -1,0 +1,30 @@
+# Publishes the site. The licensed fonts are encrypted in this repository and are opened only here.
+name: Publish the site
+on:
+  push: { branches: [main] }
+  workflow_dispatch:
+permissions: { contents: read, pages: write, id-token: write, actions: write }
+concurrency: { group: pages, cancel-in-progress: true }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.live.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - name: Open the fonts
+        env: { FONT_KEY: "${{ secrets.FONT_KEY }}" }
+        run: |
+          for f in locked/*.enc; do
+            openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -pass env:FONT_KEY -in "$f" -out "_next/static/media/$(basename "$f" .enc)"
+          done
+          test "$(head -c 4 _next/static/media/*.woff2 | grep -ac wOF2)" = "$(ls locked | wc -l)"
+          rm -r locked
+      - uses: actions/upload-pages-artifact@v5
+        id: pack
+        with: { path: ., retention-days: 1 }
+      - uses: actions/deploy-pages@v5
+        id: live
+      - name: Remove the open copy
+        if: always() && steps.pack.outputs.artifact_id
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh api -X DELETE "repos/${{ github.repository }}/actions/artifacts/${{ steps.pack.outputs.artifact_id }}"

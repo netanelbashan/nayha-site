@@ -1,5 +1,5 @@
 :HL["/nayha-site/_next/static/chunks/23svzo0ejeh34.css","style"]
-:HL["/nayha-site/_next/static/chunks/02oh-gcc-k3fy.css","style"]
+:HL["/nayha-site/_next/static/chunks/2f-0b346vua6-.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"8IzaGluZI-TKp8Us7EMBL","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"wBbjT0Q73GjYbGv0SE1Yu","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
